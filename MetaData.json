@@ -2,8 +2,8 @@
     "project": "FitAI",
     "version": "2.0",
     "schema_version": "2.0",
-    "generated_at": "2026-09-09",
-    "count": 207,
+    "generated_at": "2026-12-20",
+    "count": 228,
     "groups": [
         "back",
         "biceps",
@@ -5902,6 +5902,584 @@
                 "bodyweight"
             ],
             "instructions_en": "Start in a rigid high plank position. Lower your body under control all the way to the floor until your chest, thighs, and pelvis rest flat. At the bottom, briefly lift both palms 2 inches off the floor to disengage momentum and ensure full depth. Plant your hands firmly back under your shoulders, brace your core, and push the floor away in one unified piece back to the top plank position."
+        },
+        {
+            "id": 213,
+            "name": "Banded Face Pull",
+            "group": "shoulders",
+            "folder": "Shoulders",
+            "video_path": "Shoulders/Banded_Face_Pull.mp4",
+            "equipment": "resistance band",
+            "body_part": "shoulders",
+            "primary_muscles": [
+                "rear deltoids",
+                "trapezius"
+            ],
+            "secondary_muscles": [
+                "rhomboids",
+                "biceps"
+            ],
+            "difficulty": "beginner",
+            "force": "pull",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "banded face pull",
+                "shoulders",
+                "rear delts",
+                "upper back",
+                "resistance band"
+            ],
+            "instructions_en": "Anchor a resistance band at face height and hold one end in each hand. Stand tall with arms extended and the band taut. Pull both hands toward the sides of your face, keeping elbows high and drawing shoulder blades together. Return slowly to the start."
+        },
+        {
+            "id": 214,
+            "name": "Copenhagen Plank",
+            "group": "core",
+            "folder": "Core",
+            "video_path": "Core/Copenhagen_Plank.mp4",
+            "equipment": "body weight",
+            "body_part": "waist",
+            "primary_muscles": [
+                "adductors",
+                "obliques"
+            ],
+            "secondary_muscles": [
+                "abs",
+                "glutes",
+                "shoulders"
+            ],
+            "difficulty": "intermediate",
+            "force": "static",
+            "mechanic": "compound",
+            "is_unilateral": true,
+            "tags": [
+                "copenhagen plank",
+                "core",
+                "adductors",
+                "isometric"
+            ],
+            "instructions_en": "Lie on one side with the top ankle supported on a sturdy bench and the forearm beneath the shoulder. Lift the hips until the body forms a straight line, keeping the lower leg off the floor. Hold with the trunk braced, then lower under control. Repeat on the other side."
+        },
+        {
+            "id": 215,
+            "name": "Seated Dumbbell External Rotation",
+            "group": "shoulders",
+            "folder": "Shoulders",
+            "video_path": "Shoulders/Seated_Dumbbell_External_Rotation.mp4",
+            "equipment": "dumbbell",
+            "body_part": "shoulders",
+            "primary_muscles": [
+                "rotator cuff"
+            ],
+            "secondary_muscles": [
+                "rear deltoids",
+                "upper back"
+            ],
+            "difficulty": "beginner",
+            "force": "pull",
+            "mechanic": "isolation",
+            "is_unilateral": false,
+            "tags": [
+                "external rotation",
+                "rotator cuff",
+                "dumbbell",
+                "shoulders"
+            ],
+            "instructions_en": "Sit upright with a light dumbbell in each hand, elbows bent and tucked at the sides. Rotate the forearms outward while keeping the elbows close to the torso. Pause briefly, then return slowly to the starting position."
+        },
+        {
+            "id": 216,
+            "name": "Jefferson Curl",
+            "group": "back",
+            "folder": "Back",
+            "video_path": "Back/Jefferson_Curl.mp4",
+            "equipment": "body weight",
+            "body_part": "back",
+            "primary_muscles": [
+                "spinal erectors",
+                "hamstrings"
+            ],
+            "secondary_muscles": [
+                "glutes",
+                "calves"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "jefferson curl",
+                "spinal flexion",
+                "mobility",
+                "back"
+            ],
+            "instructions_en": "Stand with feet hip-width apart and knees softly bent. Slowly tuck the chin and round the spine forward, lowering the hands close along the legs to a comfortable range. Reverse gradually, stacking the spine to stand tall. Use a controlled, pain-free range."
+        },
+        {
+            "id": 217,
+            "name": "Tate Press",
+            "group": "triceps",
+            "folder": "Triceps",
+            "video_path": "Triceps/Tate_Press.mp4",
+            "equipment": "dumbbell",
+            "body_part": "upper arms",
+            "primary_muscles": [
+                "triceps"
+            ],
+            "secondary_muscles": [
+                "chest",
+                "anterior deltoids"
+            ],
+            "difficulty": "intermediate",
+            "force": "push",
+            "mechanic": "isolation",
+            "is_unilateral": false,
+            "tags": [
+                "tate press",
+                "triceps",
+                "dumbbell"
+            ],
+            "instructions_en": "Lie on a flat bench holding a dumbbell in each hand above the chest. Bend the elbows outward and lower the dumbbells toward the chest, keeping wrists aligned. Extend the elbows to press the weights back up without letting them collide."
+        },
+        {
+            "id": 218,
+            "name": "Banded Spanish Squat",
+            "group": "legs_glutes",
+            "folder": "Legs-Glutes",
+            "video_path": "Legs-Glutes/Banded_Spanish_Squat.mp4",
+            "equipment": "resistance band",
+            "body_part": "upper legs",
+            "primary_muscles": [
+                "quadriceps"
+            ],
+            "secondary_muscles": [
+                "glutes",
+                "calves",
+                "core"
+            ],
+            "difficulty": "beginner",
+            "force": "push",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "spanish squat",
+                "resistance band",
+                "quadriceps",
+                "legs"
+            ],
+            "instructions_en": "Anchor a sturdy strap behind the knees and step forward until it is taut. Keep the torso upright and lower into a squat, allowing the strap to support the knees. Pause at a comfortable depth, then press through both feet to stand."
+        },
+        {
+            "id": 219,
+            "name": "Barbell Rollout",
+            "group": "core",
+            "folder": "Core",
+            "video_path": "Core/Barbell_Rollout.mp4",
+            "equipment": "barbell",
+            "body_part": "waist",
+            "primary_muscles": [
+                "abs"
+            ],
+            "secondary_muscles": [
+                "shoulders",
+                "lats",
+                "lower back"
+            ],
+            "difficulty": "advanced",
+            "force": "push",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "barbell rollout",
+                "core",
+                "abs",
+                "barbell"
+            ],
+            "instructions_en": "Kneel or stand as appropriate and grip a securely loaded barbell on the floor. Brace the trunk and roll the bar forward while keeping the hips and spine controlled. Roll only as far as you can prevent the lower back from sagging, then pull the bar back to the start."
+        },
+        {
+            "id": 220,
+            "name": "Bayesian Cable Curl",
+            "group": "biceps",
+            "folder": "Biceps",
+            "video_path": "Biceps/Bayesian_Cable_Curl.mp4",
+            "equipment": "cable",
+            "body_part": "upper arms",
+            "primary_muscles": [
+                "biceps"
+            ],
+            "secondary_muscles": [
+                "forearms"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "isolation",
+            "is_unilateral": true,
+            "tags": [
+                "bayesian curl",
+                "cable curl",
+                "biceps"
+            ],
+            "instructions_en": "Stand facing away from a low cable with a single handle in one hand and the working arm slightly behind the torso. Keep the upper arm steady and curl the handle toward the shoulder. Lower slowly to the stretched starting position, then repeat on the other arm."
+        },
+        {
+            "id": 221,
+            "name": "Cossack Squat",
+            "group": "legs_glutes",
+            "folder": "Legs-Glutes",
+            "video_path": "Legs-Glutes/Cossack_Squat.mp4",
+            "equipment": "body weight",
+            "body_part": "upper legs",
+            "primary_muscles": [
+                "quadriceps",
+                "glutes",
+                "adductors"
+            ],
+            "secondary_muscles": [
+                "hamstrings",
+                "calves",
+                "core"
+            ],
+            "difficulty": "intermediate",
+            "force": "push",
+            "mechanic": "compound",
+            "is_unilateral": true,
+            "tags": [
+                "cossack squat",
+                "legs",
+                "adductors",
+                "mobility"
+            ],
+            "instructions_en": "Stand in a wide stance with toes turned slightly outward. Shift the hips to one side and bend that knee while keeping the opposite leg extended. Keep the working heel grounded and torso controlled, then push back to the center. Alternate sides."
+        },
+        {
+            "id": 222,
+            "name": "Diamond Push-Up",
+            "group": "chest",
+            "folder": "Chest",
+            "video_path": "Chest/Diamond_Push-Up.mp4",
+            "equipment": "body weight",
+            "body_part": "chest",
+            "primary_muscles": [
+                "triceps",
+                "pectoralis major"
+            ],
+            "secondary_muscles": [
+                "anterior deltoids",
+                "core"
+            ],
+            "difficulty": "intermediate",
+            "force": "push",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "diamond push-up",
+                "triceps",
+                "chest",
+                "bodyweight"
+            ],
+            "instructions_en": "Start in a high plank with hands close together beneath the chest, thumbs and index fingers forming a diamond. Keep the body straight as you bend the elbows and lower the chest toward the hands. Press back to the top without letting the hips sag."
+        },
+        {
+            "id": 223,
+            "name": "Stability Ball Dumbbell Pullover",
+            "group": "chest",
+            "folder": "Chest",
+            "video_path": "Chest/Stability_Ball_Dumbbell_Pullover.mp4",
+            "equipment": "dumbbell",
+            "body_part": "chest",
+            "primary_muscles": [
+                "pectoralis major",
+                "lats"
+            ],
+            "secondary_muscles": [
+                "triceps",
+                "serratus anterior",
+                "core"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "dumbbell pullover",
+                "stability ball",
+                "chest",
+                "back"
+            ],
+            "instructions_en": "Support the upper back on a stable exercise ball, feet planted and hips lifted. Hold one dumbbell securely with both hands above the chest with elbows softly bent. Lower it in an arc behind the head, then bring it back over the chest while keeping the torso stable."
+        },
+        {
+            "id": 224,
+            "name": "Nordic Hamstring Curl",
+            "group": "legs_glutes",
+            "folder": "Legs-Glutes",
+            "video_path": "Legs-Glutes/Nordic_Hamstring_Curl.mp4",
+            "equipment": "body weight",
+            "body_part": "upper legs",
+            "primary_muscles": [
+                "hamstrings"
+            ],
+            "secondary_muscles": [
+                "glutes",
+                "calves",
+                "core"
+            ],
+            "difficulty": "advanced",
+            "force": "pull",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "nordic curl",
+                "hamstrings",
+                "eccentric",
+                "legs"
+            ],
+            "instructions_en": "Kneel on a padded surface with ankles secured under a stable anchor. Keep the body straight from knees through shoulders and slowly lean forward by extending at the knees. Use the hamstrings to control the descent, then return to kneeling with assistance as needed."
+        },
+        {
+            "id": 225,
+            "name": "JM Press",
+            "group": "triceps",
+            "folder": "Triceps",
+            "video_path": "Triceps/JM_Press.mp4",
+            "equipment": "barbell",
+            "body_part": "upper arms",
+            "primary_muscles": [
+                "triceps"
+            ],
+            "secondary_muscles": [
+                "chest",
+                "anterior deltoids"
+            ],
+            "difficulty": "advanced",
+            "force": "push",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "jm press",
+                "triceps",
+                "barbell"
+            ],
+            "instructions_en": "Lie on a flat bench and hold a barbell above the upper chest with a close, comfortable grip. Bend the elbows to lower the bar toward the upper chest while keeping elbows angled forward. Extend the elbows to press the bar back up under control."
+        },
+        {
+            "id": 226,
+            "name": "Half-Kneeling Landmine Press",
+            "group": "shoulders",
+            "folder": "Shoulders",
+            "video_path": "Shoulders/Half-Kneeling_Landmine_Press.mp4",
+            "equipment": "barbell",
+            "body_part": "shoulders",
+            "primary_muscles": [
+                "deltoids"
+            ],
+            "secondary_muscles": [
+                "triceps",
+                "core"
+            ],
+            "difficulty": "intermediate",
+            "force": "push",
+            "mechanic": "compound",
+            "is_unilateral": true,
+            "tags": [
+                "landmine press",
+                "half kneeling",
+                "shoulders",
+                "barbell"
+            ],
+            "instructions_en": "Kneel on one knee with the opposite foot planted and hold the free end of an anchored landmine bar at shoulder height. Brace the trunk and press the bar upward and forward along its arc. Lower it under control to the shoulder and repeat on the other side."
+        },
+        {
+            "id": 227,
+            "name": "Lateral Step-Down",
+            "group": "legs_glutes",
+            "folder": "Legs-Glutes",
+            "video_path": "Legs-Glutes/Lateral_Step-Down.mp4",
+            "equipment": "body weight",
+            "body_part": "upper legs",
+            "primary_muscles": [
+                "quadriceps",
+                "glutes"
+            ],
+            "secondary_muscles": [
+                "hamstrings",
+                "calves",
+                "core"
+            ],
+            "difficulty": "beginner",
+            "force": "push",
+            "mechanic": "compound",
+            "is_unilateral": true,
+            "tags": [
+                "lateral step-down",
+                "single leg",
+                "legs",
+                "balance"
+            ],
+            "instructions_en": "Stand sideways on a low stable step with one foot planted near the edge and the other leg hanging beside it. Bend the supporting knee and lower the free heel toward the floor with control. Lightly tap the heel, then press through the step foot to return upright."
+        },
+        {
+            "id": 228,
+            "name": "Chest-Supported Rear-Delt Row",
+            "group": "back",
+            "folder": "Back",
+            "video_path": "Back/Chest-Supported_Rear-Delt_Row.mp4",
+            "equipment": "dumbbell",
+            "body_part": "back",
+            "primary_muscles": [
+                "rear deltoids",
+                "rhomboids"
+            ],
+            "secondary_muscles": [
+                "middle trapezius",
+                "biceps"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "rear delt row",
+                "chest supported",
+                "upper back",
+                "dumbbell"
+            ],
+            "instructions_en": "Lie chest-down on an incline bench with a dumbbell in each hand and arms hanging. Row the weights outward toward the upper chest with elbows flared, squeezing the shoulder blades together. Lower slowly without lifting the chest from the bench."
+        },
+        {
+            "id": 229,
+            "name": "Reverse Nordic Curl",
+            "group": "legs_glutes",
+            "folder": "Legs-Glutes",
+            "video_path": "Legs-Glutes/Reverse_Nordic_Curl.mp4",
+            "equipment": "body weight",
+            "body_part": "upper legs",
+            "primary_muscles": [
+                "quadriceps"
+            ],
+            "secondary_muscles": [
+                "hip flexors",
+                "core"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "compound",
+            "is_unilateral": false,
+            "tags": [
+                "reverse nordic curl",
+                "quadriceps",
+                "kneeling"
+            ],
+            "instructions_en": "Kneel on a padded surface with knees hip-width apart and torso upright. Keeping hips extended and body aligned, lean backward by bending at the knees. Use the quadriceps to return upright without sitting back onto the heels."
+        },
+        {
+            "id": 230,
+            "name": "Single-Leg Deadlift",
+            "group": "legs_glutes",
+            "folder": "Legs-Glutes",
+            "video_path": "Legs-Glutes/Single-Leg_Deadlift.mp4",
+            "equipment": "body weight",
+            "body_part": "upper legs",
+            "primary_muscles": [
+                "glutes",
+                "hamstrings"
+            ],
+            "secondary_muscles": [
+                "calves",
+                "core",
+                "lower back"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "compound",
+            "is_unilateral": true,
+            "tags": [
+                "single leg deadlift",
+                "balance",
+                "hinge",
+                "legs"
+            ],
+            "instructions_en": "Stand on one leg with a soft bend in the knee. Hinge at the hips while extending the free leg behind you, keeping the spine neutral and hips level. Return to standing using the supporting leg and glutes. Repeat on the other side."
+        },
+        {
+            "id": 231,
+            "name": "Spider Curl",
+            "group": "biceps",
+            "folder": "Biceps",
+            "video_path": "Biceps/Spider_Curl.mp4",
+            "equipment": "dumbbell",
+            "body_part": "upper arms",
+            "primary_muscles": [
+                "biceps"
+            ],
+            "secondary_muscles": [
+                "forearms"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "isolation",
+            "is_unilateral": false,
+            "tags": [
+                "spider curl",
+                "biceps",
+                "dumbbell"
+            ],
+            "instructions_en": "Lie chest-down on an incline bench with arms hanging vertically and a dumbbell in each hand. Keep the upper arms still and curl the weights toward the shoulders. Lower until the arms hang straight again without swinging the torso."
+        },
+        {
+            "id": 232,
+            "name": "Tibialis Raise",
+            "group": "legs_glutes",
+            "folder": "Legs-Glutes",
+            "video_path": "Legs-Glutes/Tibialis_Raise.mp4",
+            "equipment": "body weight",
+            "body_part": "lower legs",
+            "primary_muscles": [
+                "tibialis anterior"
+            ],
+            "secondary_muscles": [
+                "ankle stabilizers"
+            ],
+            "difficulty": "beginner",
+            "force": "pull",
+            "mechanic": "isolation",
+            "is_unilateral": false,
+            "tags": [
+                "tibialis raise",
+                "shins",
+                "ankle",
+                "bodyweight"
+            ],
+            "instructions_en": "Stand with your back lightly against a wall and heels on the floor. Lift the forefeet and toes toward the shins while keeping the heels planted. Pause, then lower the toes slowly to the floor."
+        },
+        {
+            "id": 233,
+            "name": "Zottman Curl",
+            "group": "biceps",
+            "folder": "Biceps",
+            "video_path": "Biceps/Zottman_Curl.mp4",
+            "equipment": "dumbbell",
+            "body_part": "upper arms",
+            "primary_muscles": [
+                "biceps",
+                "brachialis"
+            ],
+            "secondary_muscles": [
+                "forearms"
+            ],
+            "difficulty": "intermediate",
+            "force": "pull",
+            "mechanic": "isolation",
+            "is_unilateral": false,
+            "tags": [
+                "zottman curl",
+                "biceps",
+                "forearms",
+                "dumbbell"
+            ],
+            "instructions_en": "Stand holding a dumbbell in each hand with palms facing forward. Curl both weights toward the shoulders, rotate the wrists to palms-down at the top, then lower slowly with the overhand grip. Rotate back to palms-forward at the bottom."
         }
     ]
 }

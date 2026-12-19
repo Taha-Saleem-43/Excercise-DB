@@ -48,6 +48,13 @@
 141. Glute Rainbows
 142. Prisoner Good Morning
 
+218. Banded Spanish Squat
+221. Cossack Squat
+224. Nordic Hamstring Curl
+227. Lateral Step-Down
+229. Reverse Nordic Curl
+230. Single-Leg Deadlift
+232. Tibialis Raise
 === Chest ===
 28. Barbell Bench Press
 29. Dumbbell Bench Press
@@ -70,6 +77,8 @@
 210. Wide-Grip Push-Up
 212. Hand-Release Push-Up
 
+222. Diamond Push-Up
+223. Stability Ball Dumbbell Pullover
 === Back ===
 42. Pull-Up
 43. Chin-Up
@@ -98,6 +107,8 @@
 151. Superman
 152. Prone Y-T-W Raises
 
+216. Jefferson Curl
+228. Chest-Supported Rear-Delt Row
 === Shoulders ===
 59. Barbell Shoulder Press
 60. Dumbbell Shoulder Press
@@ -124,6 +135,9 @@
 204. Incline Rear Delt Raise
 205. Barbell Bradford Press
 
+213. Banded Face Pull
+215. Seated Dumbbell External Rotation
+226. Half-Kneeling Landmine Press
 === Biceps ===
 71. Barbell Bicep Curl
 72. Dumbbell Bicep Curl
@@ -134,6 +148,9 @@
 77. Cable Bicep Curl
 78. EZ-Bar Curl
 
+220. Bayesian Cable Curl
+231. Spider Curl
+233. Zottman Curl
 === Triceps ===
 79. Cable Tricep Pushdown
 80. Rope Tricep Pushdown
@@ -144,6 +161,8 @@
 85. Tricep Dips
 86. Dumbbell Tricep Kickback
 
+217. Tate Press
+225. JM Press
 === Core ===
 87. Crunch
 88. Sit-Up
@@ -183,6 +202,8 @@
 173. Reverse Plank
 174. Bear Plank Hold
 
+214. Copenhagen Plank
+219. Barbell Rollout
 === Conditioning ===
 103. Jumping Jack
 104. Burpee
